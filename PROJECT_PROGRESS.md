@@ -1,5 +1,14 @@
 # Project Progress - SAM_Multitasker (2026-Q4)
 
+## Q4 release merged into master (SAM_Multitasker#14) - 2026-12-29
+
+- **PR/status:** [SAM_Multitasker#14](https://github.com/SAM-BIM/SAM_Multitasker/pull/14) merged into `master` at `8464e81af60a9ef9d54ffdc56e3f7a882b2d9aff` on 2026-12-29.
+- **Work:** promoted `release/2026-Q4` (`fa7688d86b2107b0c7abb47af7d45ef29c9a5f64`) into `master` with a merge commit. The merge tree equals the release tree.
+- **Decisions:** the release branch is `sow/2026-Q4` without the internal agent and continuity files; other internal-looking documentation is retained, and non-essential documentation housekeeping is deferred to Q1 (owner, 2026-12-29).
+- **Validation:** push-to-`master` runs on the merge commit: [Build (Windows) success](https://github.com/SAM-BIM/SAM_Multitasker/actions/runs/52542596233).
+- **Remaining gaps:** Not done, as instructed: installer, tags, publication, deployment, quarter freeze, Q1 bootstrap. `sow/2026-Q4` and `release/2026-Q4` are kept.
+- **Follow-up:** none for this merge. Installer, tags and publication remain a separate owner decision.
+
 ## Roslyn Diagnostic collision repair closeout - 2026-10-15
 
 - [SAM_Multitasker#12](https://github.com/SAM-BIM/SAM_Multitasker/pull/12) merged into `sow/2026-Q4` as `e58b00ba999a993fe86ebeadd7a30b40100dc9e8`, pinned to approved final head `e245510aaa934e1f4bd67f7434170aeede271997`. Owner authorized merging once green; final Build and SPDX passed before merge. Validated content `cfe9d116c1d9837e23ada308d535029eaf6de773`; later commits contain evidence only. Merged production/test trees match that content exactly.
